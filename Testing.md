@@ -15,11 +15,19 @@ Next start the TreeApp bash in the other shell
 $ docker-compose run -p 1337:1337 ginko bash
 ```
 
-Now you can execute the tests
+Now you can execute the tests. 
 
+To execute the integration tests run
 ```bash
 $ npm test  
 ```
+
+To execute the frontend jest tests
+```bash
+$ cd ginko
+$ npm run test
+```
+When the jest menu appears press 'a' to run all tests.
 
 
 
